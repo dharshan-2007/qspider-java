@@ -1,3 +1,4 @@
+package general;
 import java.util.Scanner;
 public class ConditionEx2{
     public static void main(String[] args)

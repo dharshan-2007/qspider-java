@@ -1,3 +1,4 @@
+package general;
 public class VariableEx {
     public static void main(String[] args)
     {
